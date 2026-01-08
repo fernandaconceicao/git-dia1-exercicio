@@ -1,0 +1,7 @@
+Aprendizados do Dia 1:
+- Git é local
+- GitHub é remoto
+- Commit é uma foto
+- git status salva vidas
+
+
